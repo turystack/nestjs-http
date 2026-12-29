@@ -3,7 +3,7 @@
 	"name": "@turystack/nestjs-http",
 	"description": "Named HTTP clients on native fetch with built-in retry, timeout, circuit breaker, logging and metrics.",
 	"private": false,
-	"version": "1.1.0",
+	"version": "1.1.1",
 	"type": "module",
 	"packageManager": "pnpm@10.12.3",
 	"sideEffects": false,
